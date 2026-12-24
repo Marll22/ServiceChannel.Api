@@ -1,0 +1,32 @@
+# ServiceChannel — Harvested Documentation & Knowledge Base Sources
+
+- **Product Slug:** `servicechannel`
+- **Total Harvested Documents:** 23 (22 Official Vendor, 1 Third-Party)
+- **Total Extracted Size:** 150.2 KB
+- **Retrieved:** 2026-12-23
+
+| File | Title | Source Type | Size | Original URL | Summary |
+| --- | --- | --- | ---: | --- | --- |
+| `api-basics.md` | API Basics | Official Vendor | 0.6 KB | https://developer.servicechannel.com/basics/ | Introductory information to get familiar with the ServiceChannel API... |
+| `official-about-invoices.md` | About Invoices | Official Vendor | 0.8 KB | https://developer.servicechannel.com/guides/invoices/about-invoices/ | When the work is done, service providers generate an invoice to get paid.... |
+| `official-about-webhooks.md` | About Webhooks | Official Vendor | 6.2 KB | https://developer.servicechannel.com/guides/wh/about-webhooks/ | Webhooks are a powerful tool that can notify you of important events happening to your work orders, invoices, or proposa |
+| `official-about-work-orders.md` | About Work Orders | Official Vendor | 1.1 KB | https://developer.servicechannel.com/guides/wo/about-work-orders/ | A work order is a task to perform repair or maintenance services.... |
+| `official-api-overview.md` | API Overview | Official Vendor | 2.7 KB | https://developer.servicechannel.com/basics/introduction/overview/ | The ServiceChannel API is a RESTful and stateless API. It has predictable, resource-oriented URLs and accepts POST, GET, |
+| `official-approaches-to-creating-a-wo.md` | Approaches to Creating a WO | Official Vendor | 0.8 KB | https://developer.servicechannel.com/guides/wo/approaches-to-creating-wo/ | The ServiceChannel UI provides two ways of submitting a work order (WO): through the Service Request Dashboard and Class |
+| `official-create-a-webhook.md` | Create a Webhook | Official Vendor | 8.9 KB | https://developer.servicechannel.com/guides/wh/create-a-webhook/ | With webhooks, you can subscribe to events that you find important, useful, or interesting.... |
+| `official-create-a-work-order-classic-approach.md` | Create a Work Order. Classic Approach | Official Vendor | 12.5 KB | https://developer.servicechannel.com/guides/wo/create-wo-classic/ | There are two ways to create a work order : the âwizardâ approach and the classic approach. To follow the âwizardâ |
+| `official-create-a-work-order-issuelist-approach.md` | Create a Work Order. IssueList Approach | Official Vendor | 46.1 KB | https://developer.servicechannel.com/guides/wo/create-wo-issuelist/ | You can follow two approaches to create a work order : the classic approach and the IssueList approach. For the classic  |
+| `official-create-and-manage-webhooks-in-service-automation.md` | Create and Manage Webhooks in Service Automation | Official Vendor | 4.8 KB | https://developer.servicechannel.com/guides/wh/create-and-manage-webhooks-in-UI/ | Besides setting up webhooks via the API, you can create and manage them in the Webhooks section of Service Automation an |
+| `official-find-and-filter-work-orders.md` | Find and Filter Work Orders | Official Vendor | 2.5 KB | https://developer.servicechannel.com/guides/wo/find-and-filter-wo/ | Sometimes you may need to filter created WOs by a status. Use this request to get a list of work order IDs with a certai |
+| `official-getting-started.md` | Getting Started | Official Vendor | 3.4 KB | https://developer.servicechannel.com/basics/introduction/getting-started/ | ServiceChannel has a host of various modules and features, but the cornerstone of our platform is aÂ work order .... |
+| `official-invoice-parameters.md` | Invoice Parameters | Official Vendor | 5.7 KB | https://developer.servicechannel.com/guides/invoices/invoice-parameters/ | Use this table as a reference to correctly fill out the body of the request to create an invoice. Please note that this  |
+| `official-manage-webhooks.md` | Manage Webhooks | Official Vendor | 7.0 KB | https://developer.servicechannel.com/guides/wh/manage-webhooks/ | After setting up webhooks, you will be receiving real-time notifications and will not need to poll for new data anymore. |
+| `official-test-your-webhook-url.md` | Test Your Webhook URL | Official Vendor | 2.3 KB | https://developer.servicechannel.com/guides/wh/test-your-webhook-url/ | To receive events from us, you need to configure a webhook target URL. A target URL is usually a special URL where a ser |
+| `official-types-of-invoices.md` | Types of Invoices | Official Vendor | 1.1 KB | https://developer.servicechannel.com/guides/invoices/invoice-types/ | There are two types of invoices: a Standard Invoice and a Line Item Invoice.... |
+| `official-update-a-work-order-status.md` | Update a Work Order Status | Official Vendor | 1.7 KB | https://developer.servicechannel.com/guides/wo/update-wo/ | For further work order processing, for example, to create an invoice, you may need to change a work order status.... |
+| `platform-administration.md` | Platform Administration | Official Vendor | 3.7 KB | https://servicechannel.com/services/platform-administration/ | ServiceChannel configures your account for ongoing efficiency and accuracy.... |
+| `providers.md` | Providers | Official Vendor | 7.3 KB | https://servicechannel.com/products/provider-management/ | Oversee provider relationships from beginning to end... |
+| `secure-your-place-in-our-network-of-proven-providers.md` | Secure your place in our network of proven providers | Official Vendor | 2.4 KB | https://servicechannel.com/services-providers/get-started/ | You’re just 3 easy steps away from accelerating your business.... |
+| `viewing-the-work-order-details-page.md` | Viewing the Work Order Details Page | Third-Party (Partner/Community/Technical) | 12.9 KB | https://servicechannel.atlassian.net/wiki/spaces/SCUCP/pages/616662737/Viewing+the+Work+Order+Details+Page | The detailed view of a work order is comprehensive, as it lets you manage the work order with more detail. Specifically, |
+| `work-order-management.md` | Work Order Management | Official Vendor | 3.5 KB | https://servicechannel.com/services/work-order-management/ | ServiceChannel coordinates work orders end to end to expedite work and control costs.... |
+| `work-orders-and-invoices.md` | Work orders and invoices | Official Vendor | 12.3 KB | https://servicechannel.com/products/work-orders/ | Work order automation built for multi-site operators – from intake to invoice, across every district, region, and brand  |
