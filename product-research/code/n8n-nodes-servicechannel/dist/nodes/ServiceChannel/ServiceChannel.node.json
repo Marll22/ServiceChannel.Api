@@ -1,0 +1,18 @@
+{
+    "node": "n8n-nodes-base.serviceChannel",
+    "nodeVersion": "1.0",
+    "codexVersion": "1.0",
+    "categories": ["Productivity", "Operations"],
+    "resources": {
+        "primaryDocumentation": [
+            {
+                "url": "https://developer.servicechannel.com/"
+            }
+        ],
+        "credentialDocumentation": [
+            {
+                "url": "https://developer.servicechannel.com/basics/general/authentication/"
+            }
+        ]
+    }
+}

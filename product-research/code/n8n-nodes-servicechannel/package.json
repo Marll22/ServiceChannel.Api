@@ -1,0 +1,58 @@
+{
+  "name": "n8n-nodes-servicechannel",
+  "version": "0.1.5",
+  "description": "n8n community node for the ServiceChannel API (work orders, invoices, proposals)",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "servicechannel",
+    "facilities-management"
+  ],
+  "license": "MIT",
+  "homepage": "",
+  "author": {
+    "name": "Synetix Systems",
+    "email": "josh@synetix-systems.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.15"
+  },
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier nodes credentials --write",
+    "lint": "eslint nodes credentials package.json",
+    "lintfix": "eslint nodes credentials package.json --fix",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/ServiceChannelApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ServiceChannel/ServiceChannel.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/parser": "~7.15.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-n8n-nodes-base": "^1.16.3",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "*",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
